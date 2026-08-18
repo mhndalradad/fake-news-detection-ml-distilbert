@@ -1,0 +1,5 @@
+model,ISOT_acc,ISOT_f1,LIAR_cross_acc,LIAR_cross_f1
+Linear SVM (classical),0.9956,0.9951,0.4334,0.6008
+Logistic Regression (classical),0.9894,0.9881,0.4567,0.5969
+Multinomial NB (classical),0.9598,0.9557,0.5027,0.4847
+DistilBERT (deep learning),0.9994,0.9993,0.4341,0.605

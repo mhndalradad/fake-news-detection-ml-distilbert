@@ -1,0 +1,6 @@
+experiment,accuracy,precision,recall,f1,roc_auc
+Multinomial Naive Bayes,0.5998,0.5405,0.7503,0.6283,0.6735
+Logistic Regression,0.6151,0.5966,0.4517,0.5141,0.646
+XGBoost (SVD-300),0.5657,0.5221,0.4339,0.4739,0.5735
+Linear SVM,0.611,0.6355,0.3221,0.4275,0.6481
+Random Forest (SVD-300),0.5599,0.5354,0.1802,0.2696,0.5573

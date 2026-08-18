@@ -1,0 +1,3 @@
+dataset,rows,empty_after_clean,tokens_mean,tokens_median,tokens_max,vocab_size_5k_sample
+ISOT,38644,54,230.6,208,4964,39241
+LIAR,12836,0,10.5,10,43,7238

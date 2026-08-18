@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,roc_auc,train_time_sec,predict_time_sec
+Linear SVM,0.6157,0.5634,0.5036,0.5318,0.6356,0.0203,0.0003
+Logistic Regression,0.6204,0.5852,0.4263,0.4932,0.6543,0.0285,0.0004
+XGBoost,0.59,0.5338,0.4263,0.474,0.6256,1.6108,0.0162
+Multinomial NB,0.6064,0.5652,0.3975,0.4667,0.6492,0.0019,0.0007
+Random Forest,0.6041,0.5732,0.3381,0.4253,0.6272,1.651,0.0653

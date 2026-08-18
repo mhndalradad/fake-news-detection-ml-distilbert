@@ -1,0 +1,3 @@
+experiment,accuracy,precision,recall,f1,roc_auc
+DistilBERT - ISOT → ISOT,0.9994,0.9991,0.9994,0.9993,1.0
+DistilBERT - ISOT → LIAR (cross),0.4341,0.4337,1.0,0.605,0.54

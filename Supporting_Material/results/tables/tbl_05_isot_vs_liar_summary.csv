@@ -1,0 +1,8 @@
+,ISOT,LIAR
+Total samples,38644,12836
+Fake proportion,45.2%,44.2%
+Median words,369,17
+Mean words,403,18
+Format,Full news articles,Short political statements
+Source,News websites (Reuters + flagged),PolitiFact fact-checks
+Original labels,Binary (Fake/Real),6-class (mapped to binary)

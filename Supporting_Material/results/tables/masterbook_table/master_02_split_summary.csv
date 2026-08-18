@@ -1,0 +1,7 @@
+split,rows,fake_rate
+ISOT train,26819,0.454
+ISOT valid,5747,0.454
+ISOT test,5747,0.454
+LIAR train,10248,0.438
+LIAR valid,1283,0.479
+LIAR test,1283,0.433

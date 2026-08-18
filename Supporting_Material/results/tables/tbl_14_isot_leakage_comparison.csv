@@ -1,0 +1,6 @@
+model,acc_original,f1_original,acc_stripped,f1_stripped,acc_drop,f1_drop
+Random Forest (SVD-300),0.9611,0.9561,0.9535,0.9471,0.0076,0.009
+Logistic Regression,0.9894,0.9881,0.9824,0.9803,0.007,0.0078
+XGBoost (SVD-300),0.9822,0.9802,0.9767,0.9739,0.0055,0.0063
+Multinomial Naive Bayes,0.9598,0.9557,0.9543,0.9496,0.0055,0.0061
+Linear SVM,0.9956,0.9951,0.9903,0.9892,0.0053,0.0059

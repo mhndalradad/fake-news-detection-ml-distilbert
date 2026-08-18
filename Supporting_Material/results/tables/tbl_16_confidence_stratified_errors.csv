@@ -1,0 +1,6 @@
+model,low (<0.6),medium (0.6–0.8),high (0.8–0.95),very high (>0.95)
+Logistic Regression,37,33,12,0
+Multinomial NB,63,92,79,76
+Linear SVM,5,13,12,4
+Random Forest,117,146,36,1
+XGBoost,23,38,43,33

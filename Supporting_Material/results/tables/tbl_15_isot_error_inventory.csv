@@ -1,0 +1,6 @@
+model,total_errors,error_rate,false_positives (real→fake),false_negatives (fake→real)
+Linear SVM,34,0.0044,14,20
+Logistic Regression,82,0.0106,19,63
+XGBoost,137,0.0178,41,96
+Random Forest,300,0.0389,86,214
+Multinomial NB,310,0.0402,171,139

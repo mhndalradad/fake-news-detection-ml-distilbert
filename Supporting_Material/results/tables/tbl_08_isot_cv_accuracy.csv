@@ -1,0 +1,4 @@
+model,cv_mean_accuracy,cv_std_accuracy,cv_time_s
+Logistic Regression,0.9884,0.0009,2.7
+Multinomial NB,0.959,0.0015,2.1
+Linear SVM,0.9955,0.0008,3.0
